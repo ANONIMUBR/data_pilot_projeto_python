@@ -1,0 +1,5 @@
+openrouter
+pandas
+plotly
+python-dotenv
+streamlit
